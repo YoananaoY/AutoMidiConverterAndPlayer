@@ -2,15 +2,15 @@
   <br>
   <p>
     <!-- Replace the link below with your project logo/banner -->
-    <a href="https://github.com/YOUR_USERNAME/AutoMidiConverterAndPlayer">
+    <a href="https://github.com/YoananaoY//AutoMidiConverterAndPlayer">
       <img src="https://raw.githubusercontent.com/YOUR_USERNAME/AutoMidiConverterAndPlayer/main/assets/banner.png" width="500" alt="Auto MIDI Converter and Player" />
     </a> 
   </p>
   <p>
-    <a href="https://github.com/YOUR_USERNAME/AutoMidiConverterAndPlayer/releases/latest">
+    <a href="https://github.com/YoananaoY//AutoMidiConverterAndPlayer/releases/latest">
       <img alt="Release" src="https://img.shields.io/github/v/release/YOUR_USERNAME/AutoMidiConverterAndPlayer?color=35566D&label=Release">
     </a>
-    <a href="https://github.com/YOUR_USERNAME/AutoMidiConverterAndPlayer/releases">
+    <a href="https://github.com/YoananaoY//AutoMidiConverterAndPlayer/releases">
       <img alt="Downloads" src="https://img.shields.io/github/downloads/YOUR_USERNAME/AutoMidiConverterAndPlayer/total?label=Downloads&color=2b7a78">
     </a>
     <a href="LICENSE">
