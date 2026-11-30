@@ -2,9 +2,9 @@
 name = "auto-midi-player"
 version = "8.18.0"
 description = "MIDI auto player for games"
-authors = ["Jed556 <jguiriba11@gmail.com>"]
+authors = ["Joanna Safarian <https://github.com/YoananaoY/>"]
 license = "GPL-3.0-or-later"
-repository = "https://github.com/Jed556/AutoMidiPlayer"
+repository = "https://github.com/YoananaoY/AutoMidiConverterAndPlayer"
 readme = "../README.md"
 edition = "2021"
 rust-version = "1.90"
