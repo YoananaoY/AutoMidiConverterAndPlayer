@@ -126,7 +126,7 @@ void start().catch((error) => {
   const screen = document.getElementById('boot-screen');
   if (screen) {
     const message = document.getElementById('boot-status-text') ?? document.createElement('p');
-    message.textContent = 'Unable to start Auto MIDI Player. Please restart the app.';
+    message.textContent = 'Unable to start Auto MIDI Converter and Player. Please restart the app.';
     if (!message.parentElement) screen.append(message);
   }
 });

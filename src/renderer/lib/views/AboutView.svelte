@@ -66,7 +66,7 @@
   <div class="about-container" bind:this={containerEl}>
     <!-- Header Brand Section (Centered) -->
     <header class="about-header">
-      <img src="./logo-fill.svg" alt="Auto MIDI Player" class="about-logo" />
+      <img src="./logo-fill.svg" alt="Auto MIDI Converter and Player" class="about-logo" />
       <h1 class="about-title">{t('about.appName')}</h1>
       <div class="about-version">
         <span>{t('about.versionPrefix')}{settingsStore.programVersion}</span>

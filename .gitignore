@@ -4,3 +4,11 @@ dist
 .vite
 *.log
 src-tauri/resources/docs/
+
+__pycache__/
+*.pyc
+*.mid
+*.midi
+
+.venv/
+.env

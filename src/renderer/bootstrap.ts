@@ -4,7 +4,7 @@ import App from './App.svelte';
 import { logger } from './lib/infrastructure/logger';
 
 export async function mountApplication() {
-  logger.info('Auto MIDI Player frontend initialized', 'main');
+  logger.info('Auto MIDI Converter and Player frontend initialized', 'main');
 
   const app = mount(App, {
     target: document.getElementById('app')!,

@@ -25,6 +25,7 @@
 
   // Primary Page Navigation Items (6 tabs: tracks, studio, sheet, instrument, queue, discover)
   let navItems = $derived([
+    { id: 'converter', icon: 'MusicNote2', labelKey: 'nav.converter' },
     { id: 'tracks', icon: 'Layer', labelKey: 'nav.tracks' },
     { id: 'studio', icon: 'CalendarMonth', labelKey: 'nav.studio' },
     { id: 'sheet', icon: 'ReadingList', labelKey: 'nav.sheet' },

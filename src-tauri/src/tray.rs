@@ -89,7 +89,7 @@ pub fn install(app: &AppHandle) -> tauri::Result<()> {
         .ok_or(tauri::Error::AssetNotFound("window icon".into()))?;
     let tray = TrayIconBuilder::with_id(ID)
         .icon(icon.clone())
-        .tooltip("Auto MIDI Player")
+        .tooltip("Auto MIDI Converter and Player")
         .menu(&menu)
         .show_menu_on_left_click(false)
         .on_tray_icon_event(|tray, event| {

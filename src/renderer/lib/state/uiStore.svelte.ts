@@ -35,7 +35,7 @@ export interface DialogActionRequest {
 
 class UiStore {
   // Navigation & Tabs
-  static readonly MAIN_TABS = ['tracks', 'studio', 'sheet', 'instrument', 'queue', 'songs', 'discover', 'settings'] as const;
+  static readonly MAIN_TABS = ['converter', 'tracks', 'studio', 'sheet', 'instrument', 'queue', 'songs', 'discover', 'settings'] as const;
 
   private _activeTab = $state<string>(DEFAULT_UI_PREFERENCES.lastViewedPage);
   tabHistory = $state<string[]>([DEFAULT_UI_PREFERENCES.lastViewedPage]);

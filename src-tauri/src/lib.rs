@@ -1,4 +1,5 @@
 mod config_manager;
+mod converter;
 #[cfg(any(not(windows), test))]
 mod desktop_open;
 mod media_controls;
@@ -2180,7 +2181,7 @@ pub fn run() {
     let context = {
         let mut context = context;
         webview_data::prepare(context.config_mut())
-            .expect("Failed to relocate WebView2 data; close other Auto MIDI Player instances and retry");
+            .expect("Failed to relocate WebView2 data; close other Auto MIDI Converter and Player instances and retry");
         context
     };
 
@@ -2195,7 +2196,7 @@ pub fn run() {
             // Local logging is available even before setup; diagnostics wait.
             let _ = logging::init_logger(logging::ALL_STEPS_VERBOSITY, cfg!(debug_assertions));
             logging::log_startup(
-                "Auto MIDI Player",
+                "Auto MIDI Converter and Player",
                 env!("CARGO_PKG_VERSION"),
                 Some("run"),
                 Some(file!()),
@@ -2555,6 +2556,7 @@ pub fn run() {
             tray::on_window_event(window, event);
         })
         .invoke_handler(tauri::generate_handler![
+	    converter::convert_audio_to_midi,
             system_info::get_system_snapshot,
             media_controls::sync_media_controls,
             midi_input::get_midi_input_state,

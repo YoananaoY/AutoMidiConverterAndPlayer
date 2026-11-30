@@ -126,7 +126,7 @@ fn create_session(app: &AppHandle) -> Result<Session, String> {
 
     let mut controls = MediaControls::new(PlatformConfig {
         dbus_name: "AutoMidiPlayer",
-        display_name: "Auto MIDI Player",
+        display_name: "Auto MIDI Converter and Player",
         hwnd,
     })
     .map_err(|error| error.to_string())?;
